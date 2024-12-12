@@ -1,6 +1,4 @@
-Welcome to the Dictionary-of-Android-Studio-Developer wiki!
 🎩Словарь Андроид Разработчика:
-
 🫴База:
 Блок ниже должен знать каждый!
 ___________
